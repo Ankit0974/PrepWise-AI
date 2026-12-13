@@ -1,0 +1,19 @@
+services:
+  prepwise-ai:
+    build: .
+    container_name: prepwise-ai
+    ports:
+      - "8501:8501"
+
+    env_file:
+      - .env
+
+    volumes:
+      - prepwise_data:/app/data
+      - prepwise_hf_cache:/root/.cache/huggingface
+
+    restart: unless-stopped
+
+volumes:
+  prepwise_data:
+  prepwise_hf_cache:

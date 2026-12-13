@@ -1,0 +1,34 @@
+```dockerignore
+# Git
+.git/
+.gitignore
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Uploaded and generated data
+data/uploads/
+data/processed/
+data/vectorstore/
+
+# Testing and development
+.pytest_cache/
+.coverage
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+```
